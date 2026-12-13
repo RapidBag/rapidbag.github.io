@@ -1,0 +1,9 @@
+* { box-sizing: border-box; }
+body { margin: 0 auto; max-width: 48rem; padding: 1.5rem; line-height: 1.6; font-family: system-ui, sans-serif; color-scheme: light dark; }
+header { display: flex; flex-wrap: wrap; gap: 1rem; justify-content: space-between; padding-block: .75rem; border-bottom: 1px solid GrayText; }
+header > a { font-weight: 750; }
+nav { display: flex; gap: 1rem; }
+main { padding-block: 1rem 3rem; }
+h1, h2 { line-height: 1.25; }
+a { text-underline-offset: .15em; }
+li + li { margin-top: .75rem; }
