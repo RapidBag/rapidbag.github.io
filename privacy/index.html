@@ -11,19 +11,25 @@
 <main><h1>RapidBag Privacy Policy</h1>
 <p>Effective December 13, 2026</p>
 <p>This policy explains how RapidBag, operated by Linus Boehm, handles information in the iOS app and on this support site.</p>
-<h2>Information RapidBag uses</h2>
-<ul>
-<li><strong>On-device use:</strong> You can create trips and use packing lists without signing in. Trip and profile information can stay on your device when you don’t use account sync or sharing. Features such as destination search and forecasts make network requests.</li>
-<li><strong>Accounts:</strong> Firebase Authentication assigns a user identifier, including when you use sharing as a guest. If you choose Sign in with Apple or Google, Firebase can receive and retain the email address supplied by that provider, including an Apple relay address if you choose Hide My Email. The app shows the address in Account settings; it isn’t included in trip sharing.</li>
-<li><strong>Sync and collaboration:</strong> Firebase stores the information needed to sync your account or let you collaborate. This can include display names, traveler profile details such as dates of birth, trip dates and destinations, packing lists and progress, and private trip notes and links when synced. Collaborators can see the trip information you share with them; private trip notes and links are not shared through trip invitations.</li>
-<li><strong>Destinations and weather:</strong> Destination search uses Apple’s mapping services. When RapidBag requests a forecast, it sends coordinates for your selected trip destination to Open-Meteo, not your phone’s current GPS location. Open-Meteo’s terms say its free service may log IP addresses and request coordinates for technical and troubleshooting purposes, and deletes those logs after 90 days.</li>
-</ul>
+<h2>What information leaves your device?</h2>
+<h3>When you plan a trip on your own</h3>
+<p>You can create trips and use packing lists without an account. If you don’t enable sync or share a trip, your trip and profile records stay on your device. Destination search and weather are separate: they make network requests even when you aren’t signed in.</p>
+<h3>When you join a shared trip as a guest</h3>
+<p>Firebase Authentication assigns you a guest identifier. You don’t need to give RapidBag an email address to join as a guest. Firebase stores membership, display names, and shared trip information such as trip dates, destinations, packing lists, and progress. Other members can see information shared with the group. Private trip notes and links aren’t shared through trip invitations.</p>
+<h3>When you sign in to sync</h3>
+<p>If you choose Sign in with Apple or Google, Firebase Authentication receives an account identifier and can retain the email address supplied by that provider. This can be an Apple relay address if you choose Hide My Email. RapidBag uses the email for the account feature and displays it in Account settings. It isn’t included in trip sharing or used to send promotional email.</p>
+<p>Sync can store display names, traveler profile details such as dates of birth, trip dates and destinations, packing lists and progress, and private trip notes and links in Firebase so you can access them on your devices.</p>
+<h3>When you search for a destination or check the weather</h3>
+<p>Destination search uses Apple’s mapping services. A forecast request sends the coordinates of your selected trip destination to Open-Meteo, not your phone’s current GPS location. <a href="https://open-meteo.com/en/terms">Open-Meteo’s terms</a> say its free service may log IP addresses and request coordinates for technical and troubleshooting purposes and deletes those logs after 90 days.</p>
 <h2>How information is used</h2>
 <p>RapidBag uses this information to provide sign-in, packing recommendations, forecasts, sync, and collaboration, and to respond if you request support. RapidBag does not sell personal information or use it for advertising or cross-app tracking.</p>
 <p>Service providers include <a href="https://firebase.google.com/support/privacy">Google Firebase</a> for authentication and cloud storage, Apple or Google for the sign-in method you choose, and <a href="https://open-meteo.com/en/terms">Open-Meteo</a> for forecasts. This website is hosted by GitHub Pages; see <a href="https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement">GitHub’s privacy statement</a> for its handling of web requests.</p>
+<h2>Where information is processed</h2>
+<p>Service providers may process information outside your country. For example, <a href="https://firebase.google.com/support/privacy">Google says Firebase Authentication processes data in the United States</a>. Storage and processing locations vary by service.</p>
 <h2>Retention and deletion</h2>
-<p>Cloud account and synced data are kept to provide the service until you delete the relevant data or account. To request account deletion in the app, open <strong>Settings → Account → Delete Account</strong>. Deletion removes the account and its private cloud data and removes the account from shared trips. Active shared trips and packing progress remain available to the other collaborators. RapidBag removes the deleted account’s attribution where applicable, but shared trip content can remain.</p>
-<p>Limited records may be kept to confirm deletion, prevent deleted data from being recreated, or meet legal obligations. If you contact support, we use your email and message to respond and handle your request.</p>
+<p>We keep cloud account and synced data to provide the service. To delete your account, including a guest account, open <strong>Settings → Account → Delete Account</strong>. When deletion completes, RapidBag removes the authentication account and its private cloud data, clears the local account’s synced data on the device used to request deletion, and removes the account from shared trips.</p>
+<p>Active shared trips and packing progress remain available to other collaborators. RapidBag removes the deleted account’s attribution where applicable, but shared trip content can remain. Limited records may remain to confirm deletion, prevent older app sessions from recreating deleted data, or meet legal obligations.</p>
+<p>If you contact support, we use your email and message to respond and handle your request.</p>
 <h2>Contact and privacy requests</h2>
 <p>For privacy questions or to request access, correction, or deletion, email <a href="mailto:packrapidbag@gmail.com">packrapidbag@gmail.com</a>.</p></main>
 </body>
